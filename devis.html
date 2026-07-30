@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devis - KOLA SYSTEMS</title>
+  <link rel="shortcut icon" href="images/kola systems.jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Oxanium:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Oxanium', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    
+
+    @media (max-width: 768px) {
+      .carousel-caption h3 {
+        font-size: 1.5rem;
+      }
+      .carousel-caption p {
+        font-size: 1rem;
+      }
+    }
+
+    .about-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .about-text, .about-image {
+      flex: 1 1 50%;
+    }
+
+    .about-image {
+      text-align: center;
+    }
+
+    .about-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .formulaire {
+      display: grid;
+      gap: 1rem;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      color: #000;
+    }
+
+    .formulaire input,
+    .formulaire textarea,
+    .formulaire select {
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    .formulaire button {
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .formulaire button:hover {
+      background: #1f1f56;
+    }
+    
+    h1 {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 2rem;
+    }
+
+    p {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+
+  </style>
+</head>
+<body>
+  <header class="navbar-container">
+  <!-- Barre de navigation flottante -->
+  <nav class="navbar">
+      <a href="#" class="logo">
+      <img src="images/kola systems.jpeg" alt="Logo KOLA SYSTEMS">
+    </a>
+    <button class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="menu-wrapper" id="menu-wrapper">
+      <nav class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="solutions.html">Nos solutions</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </nav>
+  </header>
+  <br><br><br><br>
+      <h1>Demander un devis</h1>
+      <p>Merci de remplir ce formulaire pour que nous puissions vous proposer une solution adaptée.</p>
+      <form novalidate>
+        <div class="form-group">
+          <label for="name">Nom / Entreprise <span aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" placeholder="Nom / Entreprise" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" placeholder="Email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Objet de la demande</label>
+          <input type="text" id="subject" name="subject" placeholder="Objet de la demande" />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Décrivez votre besoin</label>
+          <textarea id="message" name="message" rows="6" placeholder="Décrivez votre besoin..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Envoyer ma demande</button>
+      </form>
+<br><br><br><br> <br><br><br><br>
+  <footer class="footer">
+    <div class="footerContent container">
+      <div class="footer-text">
+        <p>&copy; 2025 KOLA SYSTEMS - Tous droits réservés</p>
+      </div>
+      <div class="socials">
+        <a href="https://wa.me/+2250779006216" aria-label="WhatsApp" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61578722342104" aria-label="Facebook" target="_blank" rel="noopener">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https:www.linkedin.com/in/3i-domotique-180407377" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.instagram.com/ton_profil" aria-label="Instagram" target="_blank" rel="noopener">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu hamburger
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('menu-wrapper').classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>À propos - KOLA SYSTEMS</title>
+  <link rel="shortcut icon" href="images/kola%20systems.jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Oxanium:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <style>
+    /* ========================================
+       AJUSTEMENTS SPÉCIFIQUES À LA PAGE À PROPOS
+       ======================================== */
+    
+    /* Équipe - Photos en cercle */
+    .team-photo {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 1rem;
+      border: 3px solid #00e5ff;
+      transition: all 0.3s ease;
+      background: #f0f0f0;
+    }
+
+    .team-photo:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+    }
+
+    .team-card {
+      padding-top: 1.5rem;
+    }
+
+    .team-card h5 {
+      margin-bottom: 0.3rem;
+      font-family: 'Audiowide', sans-serif;
+    }
+
+    .team-role {
+      color: #00b8d6;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .team-desc {
+      font-size: 0.9rem;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    /* Chiffres - Animation au survol */
+    .stat-number {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #00e5ff;
+      font-family: 'Audiowide', sans-serif;
+      transition: all 0.3s ease;
+    }
+
+    .stat-card:hover .stat-number {
+      transform: scale(1.1);
+      text-shadow: 0 0 30px rgba(0, 229, 255, 0.2);
+    }
+
+    .stat-label {
+      font-weight: 600;
+      color: #010028;
+      margin-bottom: 0;
+    }
+
+    /* Section Mission */
+    .mission-text {
+      font-size: 1.1rem;
+      color: #444;
+      line-height: 1.8;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    /* Responsive - Équipe */
+    @media (max-width: 768px) {
+      .team-photo {
+        width: 100px;
+        height: 100px;
+      }
+
+      .stat-number {
+        font-size: 2.2rem;
+      }
+
+      .mission-text {
+        font-size: 1rem;
+        padding: 0 1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .team-photo {
+        width: 80px;
+        height: 80px;
+      }
+
+      .stat-number {
+        font-size: 1.8rem;
+      }
+
+      .grid-4 {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar-container">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="images/kola%20systems.jpeg" alt="Logo KOLA SYSTEMS">
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="menu-wrapper" id="menu-wrapper">
+        <div class="menu">
+          <a href="index.html">Accueil</a>
+          <a href="a-propos.html" aria-current="page">À propos</a>
+          <a href="solutions.html">Nos solutions</a>
+          <a href="realisations.html">Réalisations</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== CONTENU PRINCIPAL ========== -->
+  <main class="mainContent">
+    
+    <!-- ===== HERO / BANNIÈRE ===== -->
+    <section class="hero" style="min-height: 40vh; padding: 60px 20px 40px;">
+      <div class="hero-text">
+        <h1>À propos de KOLA SYSTEMS</h1>
+        <p>
+          KOLA SYSTEMS est une entreprise ivoirienne spécialisée dans les technologies de pesage,
+          l'automatisation industrielle et la domotique. Nous concevons et intégrons des solutions
+          intelligentes adaptées aux besoins de nos clients dans les secteurs du transport,
+          de l'industrie et de l'habitat.
+        </p>
+        <p>
+          Notre mission est de moderniser les infrastructures à travers des solutions connectées,
+          fiables et durables, en mettant l'innovation au service de l'efficacité.
+        </p>
+        <div style="margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="contact.html" class="btn-primary">
+            <i class="fas fa-paper-plane"></i> Contactez-nous
+          </a>
+          <a href="#equipe" class="btn-primary-outline">
+            <i class="fas fa-users"></i> Découvrir l'équipe
+          </a>
+        </div>
+      </div>
+      <div class="hero-illu">
+        <img src="images/groupe%20Kola.png" alt="Équipe KOLA SYSTEMS" style="border-radius: 16px; box-shadow: 0 8px 30px rgba(0,0,0,0.1); max-width: 400px; width: 100%;">
+      </div>
+    </section>
+
+    <!-- ===== NOS VALEURS ===== -->
+    <section class="section">
+      <h2 class="section-title">Nos valeurs</h2>
+      <div class="grid-3">
+        <div class="card text-center">
+          <div class="card-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h5>Innovation</h5>
+          <p>Nous plaçons l'innovation au cœur de nos solutions pour répondre aux défis technologiques de demain.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card-icon">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h5>Confiance</h5>
+          <p>La relation de confiance avec nos clients est essentielle. Nous garantissons un accompagnement personnalisé.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h5>Durabilité</h5>
+          <p>Nos solutions sont conçues pour être durables et respectueuses de l'environnement.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOTRE ÉQUIPE ===== -->
+    <section class="section" id="equipe">
+      <h2 class="section-title">Notre équipe</h2>
+      <div class="grid-3">
+        <!-- Membre 1 - CEO -->
+        <div class="card text-center team-card">
+          <img src="images/pdg.png" alt="Sony Christoph" class="team-photo">
+          <h5>Sony Christoph</h5>
+          <p class="team-role">Fondateur &amp; CEO</p>
+          <p class="team-desc">Expert en technologies de pesage, électronique, informatique et automatisation industrielle.</p>
+        </div>
+
+        <!-- Membre 2 - Ingénieurs -->
+        <div class="card text-center team-card">
+          <img src="images/groupe%20KOLA%20S.png" alt="Équipe ingénieurs" class="team-photo">
+          <h5>Le groupe des ingénieurs</h5>
+          <p class="team-role">Ingénierie &amp; R&amp;D</p>
+          <p class="team-desc">Spécialistes en solutions connectées, domotique et gestion intelligente de l'énergie.</p>
+        </div>
+
+        <!-- Membre 3 - Techniciens -->
+        <div class="card text-center team-card">
+          <img src="images/kola%20systems.jpeg" alt="Berenger Otchoumou & Sylla" class="team-photo">
+          <h5>Berenger Otchoumou &amp; Sylla</h5>
+          <p class="team-role">Techniciens Supérieurs</p>
+          <p class="team-desc">Experts en installation, maintenance et dépannage des systèmes de pesage et d'automatisation.</p>
+        </div>
+
+        <!-- Membre 4 - Équipe complète -->
+        <div class="card text-center team-card">
+          <img src="images/groupe.png" alt="L'équipe KOLA SYSTEMS" class="team-photo">
+          <h5>L'équipe KOLA SYSTEMS</h5>
+          <p class="team-role">Commercial &amp; Support</p>
+          <p class="team-desc">Notre équipe commerciale, électroniciens et informaticiens à votre service.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOS CHIFFRES ===== -->
+    <section class="section">
+      <h2 class="section-title">KOLA SYSTEMS en chiffres</h2>
+      <div class="grid-4">
+        <div class="card text-center stat-card">
+          <div class="stat-number">10+</div>
+          <p class="stat-label">Années d'expérience</p>
+        </div>
+        <div class="card text-center stat-card">
+          <div class="stat-number">150+</div>
+          <p class="stat-label">Projets réalisés</p>
+        </div>
+        <div class="card text-center stat-card">
+          <div class="stat-number">50+</div>
+          <p class="stat-label">Clients satisfaits</p>
+        </div>
+        <div class="card text-center stat-card">
+          <div class="stat-number">95%</div>
+          <p class="stat-label">Taux de recommandation</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NOTRE MISSION ===== -->
+    <section class="section" style="background: linear-gradient(135deg, #010028 0%, #1a1a4e 100%); color: #fff; border-radius: var(--radius);">
+      <h2 class="section-title" style="color: #00e5ff;">Notre mission</h2>
+      <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <p class="mission-text" style="color: #ddd;">
+          Chez <strong style="color: #00e5ff;">KOLA SYSTEMS</strong>, notre mission est de transformer les infrastructures ivoiriennes
+          en offrant des solutions technologiques innovantes, fiables et durables.
+          Nous croyons en un avenir où la technologie est au service de l'efficacité,
+          de la sécurité et du bien-être de tous.
+        </p>
+        <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
+          <a href="contact.html" class="btn-primary" style="background: #00e5ff; color: #010028; box-shadow: 0 4px 20px rgba(0,229,255,0.3);">
+            <i class="fas fa-paper-plane"></i> Discutons de votre projet
+          </a>
+          <a href="realisations.html" class="btn-primary-outline" style="border-color: #00e5ff; color: #00e5ff;">
+            <i class="fas fa-images"></i> Voir nos réalisations
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footerContent">
+      <p>&copy; 2025 KOLA SYSTEMS - Tous droits réservés</p>
+      <div class="socials">
+        <a href="https://wa.me/+2250779006216" target="_blank" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61578722342104" target="_blank" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/3i-domotique-180407377" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script>
+    // ===== MENU HAMBURGER =====
+    const hamburger = document.getElementById('hamburger');
+    const menuWrapper = document.getElementById('menu-wrapper');
+
+    if (hamburger) {
+      hamburger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        menuWrapper.classList.toggle('active');
+        document.body.classList.toggle('menu-open');
+      });
+    }
+
+    // Fermer le menu en cliquant à l'extérieur
+    document.addEventListener('click', (e) => {
+      if (window.innerWidth <= 768 && menuWrapper && menuWrapper.classList.contains('active')) {
+        if (!menuWrapper.contains(e.target) && e.target !== hamburger) {
+          menuWrapper.classList.remove('active');
+          document.body.classList.remove('menu-open');
+        }
+      }
+    });
+
+    // ===== NAVBAR SCROLL EFFECT =====
+    window.addEventListener('scroll', () => {
+      const navbar = document.querySelector('.navbar');
+      if (navbar) {
+        if (window.scrollY > 50) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      }
+    });
+
+    // ===== SCROLL REVEAL =====
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+  </script>
+
+</body>
+</html>
